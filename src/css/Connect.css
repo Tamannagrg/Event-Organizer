@@ -1,0 +1,91 @@
+.connect {
+  background-color: #cba894;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.connect-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background: #fff;
+  width: 1000px;
+  height: 600px;
+  overflow: hidden;
+  border: 8px solid #cba894;
+}
+
+.connect-text {
+  flex: 1;
+  padding: 3rem;
+  text-align: left;
+}
+
+.connect-text h4 {
+  font-size: 3rem;
+  color: #555;
+  text-align: center;
+  margin-top: 1px;
+  margin-bottom: 1px;
+}
+
+.connect-text h2 {
+  font-size: 1.8rem;
+  color: #7c5a44;
+  line-height: 1.4;
+  margin-bottom: 2rem;
+  font-style: normal;
+}
+
+.connect-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.connect-btn:hover {
+  background: #333;
+}
+
+.connect-image {
+  position: relative;
+  flex: 1;
+  height: 100%;
+}
+
+.connect-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  transition: 0.3s ease;
+  z-index: 2;
+}
+
+.slide-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.slide-btn.prev {
+  left: 15px;
+}
+
+.slide-btn.next {
+  right: 15px;
+}

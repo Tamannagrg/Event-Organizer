@@ -1,0 +1,20 @@
+.works {
+    padding: 2rem 2rem;
+    text-align: center;
+  }
+  
+  .works-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+  }
+  
+  .works-gallery img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 40px;
+  }
